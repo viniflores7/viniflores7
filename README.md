@@ -1,10 +1,8 @@
 ## 🌱 Technologies I currently work with
 
 <div align="center">
-  <img alt=".NET 4.8" src="https://img.shields.io/badge/.NET%204.8%20(ASP.NET%20MVC)-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  
+  <img alt=".NET Ecosystem" src="https://img.shields.io/badge/.NET%20Ecosystem-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />  
   <img alt="Android" src="https://img.shields.io/badge/Android%20(Java)-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img alt="Razor" src="https://img.shields.io/badge/Razor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img alt="Ruby on Rails" src="https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white" />
   <img alt="AWS Services" src="https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
   <img alt="Azure" src="https://img.shields.io/badge/microsoft%20azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
