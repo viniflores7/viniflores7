@@ -21,12 +21,12 @@ Full-stack and mobile engineer. I build products end to end: API, web, mobile, c
 
 | Area | Tools |
 |---|---|
-| **Backend** | C# · .NET · Node.js · NestJS · Laravel · Django REST |
+| **Backend** | ASP.NET (C#) · Ruby on Rails (Ruby) · Laravel (PHP) · NestJS · Express (TypeScript / Node.js) · Django REST (Python) |
 | **Frontend** | TypeScript · React · Vue.js |
 | **Mobile** | Flutter / Dart · Android (Java) · Firebase |
 | **Data** | SQL Server · PostgreSQL |
 | **Cloud & DevOps** | Docker · Kubernetes · AWS · Azure DevOps · GitHub Actions |
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,nestjs,laravel,django,ts,react,vue,flutter,dart,postgres,docker,kubernetes,aws,azure,githubactions&perline=17" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=dotnet,rails,laravel,nestjs,express,django,react,vue,flutter,postgres,docker,kubernetes,aws,azure,githubactions&perline=15" alt="Tech stack icons" />
 </p>
