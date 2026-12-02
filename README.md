@@ -1,32 +1,32 @@
-## 🌱 Technologies I currently work with
+# Vinícius Flores Ribeiro
 
-<div align="center">
-  <img alt=".NET Ecosystem" src="https://img.shields.io/badge/.NET%20Ecosystem-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />  
-  <img alt="Android" src="https://img.shields.io/badge/Android%20(Java)-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img alt="Ruby on Rails" src="https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white" />
-  <img alt="AWS Services" src="https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-  <img alt="Azure" src="https://img.shields.io/badge/microsoft%20azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFA611?style=for-the-badge&logo=firebase&logoColor=white" />
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> </div>
-</div>
- 
+**Software Engineer**
+📍 Anápolis, GO — Brazil
+
+Full-stack and mobile engineer. I build products end to end: API, web, mobile, cloud and deploy.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-flores-dev/)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:viniciusfribeiro1207@gmail.com)
+
 ---
 
-## 💻 Technologies I have worked with
+## What I'm working on
 
-<div align="center">
-  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" />
-  <img alt="Django REST" src="https://img.shields.io/badge/django%20rest-ff1709?style=for-the-badge&logo=django&logoColor=white" />
-  <img alt="Spring" src="https://img.shields.io/badge/Spring%20Web-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-</div>
+- **BI Solution** — sole developer of the company's data product, used by clients and by the internal team.
+- **Payments** — lead developer of payment solution, including its Flutter mobile app.
+- **Travel agency management platform** — full-stack features for payments and bookings.
+- **Mobile** — Flutter apps for the company's products and maintenance of a native Android/iOS app.
 
-## 📬 Contact me  
+## Tech stack
 
-<a href="https://www.linkedin.com/in/vinicius-flores-dev/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-</a>  
-<a href="mailto:viniciusfribeiro1207@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-</a>  
+| Area | Tools |
+|---|---|
+| **Backend** | C# · .NET · Node.js · NestJS · Laravel · Django REST |
+| **Frontend** | TypeScript · React · Vue.js |
+| **Mobile** | Flutter / Dart · Android (Java) · Firebase |
+| **Data** | SQL Server · PostgreSQL |
+| **Cloud & DevOps** | Docker · Kubernetes · AWS · Azure DevOps · GitHub Actions |
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,nestjs,laravel,django,ts,react,vue,flutter,dart,postgres,docker,kubernetes,aws,azure,githubactions&perline=17" alt="Tech stack icons" />
+</p>
