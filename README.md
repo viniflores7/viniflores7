@@ -25,7 +25,7 @@ Full-stack and mobile engineer. I build products end to end: API, web, mobile, c
 | **Frontend** | TypeScript · React · Vue.js |
 | **Mobile** | Flutter / Dart · Android (Java) · Firebase |
 | **Data** | SQL Server · PostgreSQL |
-| **Cloud & DevOps** | Docker · Kubernetes · AWS · Azure DevOps · GitHub Actions |
+| **Cloud & DevOps** | Docker · Kubernetes · AWS Ecosystem · Azure DevOps · GitHub Actions |
 
 <p>
   <img src="https://skillicons.dev/icons?i=dotnet,rails,laravel,nestjs,express,django,react,vue,flutter,postgres,docker,kubernetes,aws,azure,githubactions&perline=15" alt="Tech stack icons" />
